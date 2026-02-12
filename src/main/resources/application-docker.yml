@@ -1,0 +1,11 @@
+# Docker용 설정 (환경변수로 오버라이드 가능)
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://db:3306/appdb}
+    username: ${SPRING_DATASOURCE_USERNAME:appuser}
+    password: ${SPRING_DATASOURCE_PASSWORD:apppass}
+
+claude:
+  api:
+    key: ${CLAUDE_API_KEY:}
+
